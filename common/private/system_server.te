@@ -63,3 +63,6 @@ set_prop(system_server, pif_prop)
 
 # TrickyStore certificate post-processor (registered by system_server, used by keystore)
 add_service(system_server, trickystore_cert_processor_service)
+
+# PowerInsight
+add_service(system_server, power_insight_service);
