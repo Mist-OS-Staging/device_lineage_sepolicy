@@ -30,3 +30,5 @@ type trickystore_cert_processor_service, system_server_service, service_manager_
 
 # PowerInsight
 type power_insight_service, system_api_service, system_server_service, service_manager_type;
+
+type optimization_service, system_server_service, service_manager_type;

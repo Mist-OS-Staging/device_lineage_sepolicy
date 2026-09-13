@@ -33,3 +33,6 @@ trickystore_cert_processor.service        u:object_r:trickystore_cert_processor_
 
 # PowerInsight
 power_insight                             u:object_r:power_insight_service:s0
+
+# Optimizer
+optimization                              u:object_r:optimization_service:s0

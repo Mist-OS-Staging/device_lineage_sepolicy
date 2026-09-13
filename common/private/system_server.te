@@ -66,3 +66,10 @@ add_service(system_server, trickystore_cert_processor_service)
 
 # PowerInsight
 add_service(system_server, power_insight_service);
+
+add_service(system_server, optimization_service);
+allow system_server sysfs_zram:file rw_file_perms;
+allow system_server sysfs_zram:dir r_dir_perms;
+allow system_server resourcecache_data_file:dir { open read search getattr write remove_name rmdir };
+allow system_server resourcecache_data_file:file { getattr unlink };
+allow system_server resourcecache_data_file:lnk_file { getattr unlink };
